@@ -1,0 +1,54 @@
+body{
+    margin:0;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(77,109,255,0.3) 0%,
+    transparent 35%),
+
+    radial-gradient(circle at bottom right,
+    rgba(162,56,255,0.25) 0%,
+    transparent 35%),
+
+    linear-gradient(
+    135deg,
+    #050b2c,
+    #0b1448,
+    #121d63);
+}
+button{
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    background:linear-gradient(
+    90deg,
+    #4d6dff,
+    #a238ff
+    );
+
+    box-shadow:0 0 20px rgba(162,56,255,0.5);
+
+    margin-top:10px;
+}
+.heading{
+    color: white;
+    text-align: left;
+}
